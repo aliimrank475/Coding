@@ -1,0 +1,97 @@
+/* *{
+  margin: 0%;
+  padding: 0%;
+} */
+
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60vh;
+  height: 100vh;
+  /* margin-bottom: 20px; */
+}
+
+.center-img img {
+  margin-left: 200px;
+  width: 90%;
+}
+
+.container {
+  margin-right: 100px;
+  width: 300px;
+  text-align: center;
+}
+
+.heading {
+  font-family: "Pinyon Script", cursive;
+  font-weight: bold;
+  font-style: normal;
+}
+
+input {
+  width: 100%;
+  height: 32px;
+}
+
+button {
+  background-color: deepskyblue;
+  color: white;
+  border-radius: 20px;
+  width: 200px;
+  height: 30px;
+  border-color: deepskyblue;
+}
+
+.hr-lines {
+  position: relative;
+  max-width: 50px;
+  margin: 10px auto;
+  text-align: center;
+}
+
+.hr-lines:before {
+  content: " ";
+  height: 2px;
+  width: 13px;
+  background: red;
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 0;
+}
+
+.hr-lines:after {
+  content: " ";
+  height: 2px;
+  width: 13px;
+  background: red;
+  display: block;
+  position: absolute;
+  top: 50%;
+  right: 0;
+}
+
+img {
+  display: inline-block;
+  width: 30px
+}
+
+.forg:hover {
+  text-underline-position: below;
+}
+
+.lowerline {
+  /* margin-top: 10px; */
+  text-align: center;
+  word-spacing: 10px;
+  text-decoration: none;
+}
+.subloweline {
+  margin-top: 20px;
+  text-align: center;
+}
+select {
+  border: none;
+}

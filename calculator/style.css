@@ -1,0 +1,45 @@
+* {
+    /* background-color: skyblue; */
+    text-align: center;
+    margin: 0%;
+    padding: 0%;
+}
+.calculator{
+    
+    margin: auto;
+    padding: auto;
+    width: 300px;
+    height: 200px;
+}
+table{
+    margin: auto;
+    margin-top: 100px;
+    padding: auto;
+    width: 200px;
+    height: 400px;
+    background-color: black;
+}
+.pink{
+    background-color: pink;
+    color: black;
+}
+.yellow{
+    background-color: yellow;
+    color: black;
+}
+button{
+    color: white;
+    background-color: gray;
+    border-radius: 45%;
+    width: 60px;
+    height: 50px;
+}
+.wid{
+    width: 120px;
+}
+input{
+    background-color: black;
+    width: 250px;
+    height: 40px;
+border: none;
+}

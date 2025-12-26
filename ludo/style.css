@@ -1,0 +1,259 @@
+/* .ludo{
+    /* align-items: center; 
+    margin-top: 200px;
+    margin-left:40% ;
+    margin-right: 40%;
+    }
+.red {
+    background-color: red;
+    width: 100px;
+    height: 100px;
+}
+.reddot{
+    background-color: white;
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-left: 15px;
+    /* margin-right: 10px;
+}
+.breddot{
+    background-color: white;
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-left: 15px;
+    
+    } */
+* {
+    margin: 0;
+    padding: 0;
+    margin-left: 150px;
+    /* border: 10px groove black; */
+    /* align-items: center; */
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+td {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    margin: 0;
+}
+
+.red {
+    background-color: red;
+}
+
+.white {
+    background-color: white;
+    border: 1px solid black;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.green {
+    background-color: green;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.whitedot {
+    border-radius: 50%;
+    background-color: white;
+    width: 10px;
+    height: 10px;
+    border: 1px solid black;
+}
+
+img {
+    position: relative;
+    top: 340px;
+    left: 253px;
+    width: 125px;
+}
+
+.adot {
+    width: 40px;
+    height: 50px;
+    color: black;
+    background-color: white    ;
+    border-radius: 50%;
+    position: relative;
+    top: -500px;
+    left: 130px;
+}
+
+.bdot {
+    width: 40px;
+    height: 50px;
+    color: black;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    top: -550px;
+    left: 70px;
+}
+
+.cdot {
+    width: 40px;
+    height: 50px;
+    color: black;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    top: -540px;
+    left: 130px;
+}
+.ddot {
+    width: 40px;
+    height: 50px;
+    color: white;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    top: -590px;
+    left: 70px;
+}
+.edot {
+    width: 40px;
+    height: 50px;
+    background-color: white;
+    color: white;
+    /* background-color: black; */
+    border-radius: 50%;
+    position: relative;
+    top: -700px;
+    left: 450px;
+}
+.fdot {
+    width: 40px;
+    height: 50px;
+    color: white;
+    background-color: white;
+    /* background-color: black; */
+    border-radius: 50%;
+    position: relative;
+    top: -750px;
+    left: 510px;
+}
+.gdot {
+    width: 40px;
+    height: 50px;
+    color: white;
+    background-color: white;
+    /* background-color: black; */
+    border-radius: 50%;
+    position: relative;
+    top: -740px;
+    left: 510px;
+}
+.hdot{
+        width: 40px;
+    height: 50px;
+    color: white;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    top: -790px;
+    left: 450px;
+
+}
+.idot {
+    width: 40px;
+    height: 50px;
+    color: black;
+    background-color: white    ;
+    border-radius: 50%;
+    position: relative;
+    top: -500px;
+    left: 130px;
+}
+
+.jdot{
+    width: 40px;
+      height: 50px;
+    color: black;
+    background-color: white    ;
+    border-radius: 50%;
+    position: relative;
+    top: -550px;
+    left: 80px;
+
+}
+.kdot{
+       width: 40px;
+      height: 50px;
+    color: black;
+    background-color: white ;
+    border-radius: 50%;
+    position: relative;
+    top: -660px;
+    left: 130px;
+}
+.ldot{
+     width: 40px;
+      height: 50px;
+    color: black;
+    background-color: white   ;
+    border-radius: 50%;
+    position: relative;
+    top: -710px;
+    left: 80px;
+}
+.mdot {
+    width: 40px;
+    height: 50px;
+    background-color: white;
+    color: white;
+    /* background-color: black; */
+    border-radius: 50%;
+    position: relative;
+    top: -750px;
+    left: 450px;
+}
+.ndot {
+    width: 40px;
+    height: 50px;
+    color: white;
+    background-color: white;
+    /* background-color: black; */
+    border-radius: 50%;
+    position: relative;
+    top: -800px;
+    left: 510px;
+}
+.odot {
+    width: 40px;
+    height: 50px;
+    color: white;
+    background-color: white;
+    /* background-color: black; */
+    border-radius: 50%;
+    position: relative;
+    top: -790px;
+    left: 510px;
+}
+.pdot{
+        width: 40px;
+    height: 50px;
+    color: white;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    top: -840px;
+    left: 450px;
+
+}

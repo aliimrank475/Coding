@@ -1,0 +1,57 @@
+*{
+    text-align: justify;
+    /* font-size: large; */
+}
+
+.cent{
+    text-align: center;
+}
+
+.blue {
+    height: 70px;
+    background-color: deepskyblue;
+    color: blue;
+    margin-right: 140px;
+  margin-bottom: 10px;
+    padding: 1px 10px;
+    
+}
+
+.wrapper {
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+}
+.img{
+    width: 10%;
+    max-width: 40px;
+    object-fit: cover;
+    vertical-align: middle;
+    margin-right: 20%;
+
+}
+
+.about-text {
+    width: 70%;
+    margin-right: 33px;
+    /* gap: 20px */
+    font-size: 16px;
+}
+
+label{
+    text-align: center;
+    display: inline-block;
+    width: 100px;
+}
+
+
+
+
+
+
+table,tr,th,td{
+    border: 1px solid black;
+}

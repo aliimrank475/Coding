@@ -1,0 +1,150 @@
+body {
+    background-image: url(./image/28730.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-position: center; */
+    /* font-family: Arial, sans-serif; */
+}
+.nafbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 60px;
+}
+.inp{
+    padding-right: 100px;
+    width: 200px;
+    height: 25px;
+}
+.out{
+    width: 100px;
+    height: 35px;
+    background-color: orange;
+}
+
+#first {
+    font-size: 35px;
+    color: orange;
+    font-weight: bold;
+    margin: 0;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    color: white;
+    font-size: 18px;
+}
+
+ul li {
+    color: white;
+    cursor: pointer;
+}
+
+ul input {
+    padding: 8px;
+    width: 160px;
+}
+
+ul button {
+    background-color: orange;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+.lines {
+    width: 45%;
+    margin-top: 60px;
+    padding-left: 60px;
+    color: white;
+}
+
+#sec {
+    font-size: 40px;
+}
+
+#thir {
+    font-size: 55px;
+    color: orange;
+    margin-top: -15px;
+}
+
+#fou {
+    font-size: 40px;
+    margin-top: -20px;
+}
+
+.lines p {
+    margin-top: -10px;
+    width: 90%;
+    line-height: 25px;
+}
+
+.secondbutton {
+    background-color: orange;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.form {
+    background-color: black;
+    width: 320px;
+    padding: 30px;
+    border-radius: 8px;
+    position: absolute;
+    top: 140px;
+    right: 90px;
+    opacity: calc(0.8);
+}
+
+.head {
+    background: white;
+    color: orange;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+    border-radius: 5px;
+}
+
+#email,
+#password {
+    width: 90%;
+    padding: 10px;
+    border: none;
+    margin-bottom: 15px;
+    background-color: black;
+}
+
+.thirdbutton {
+    width: 300px;
+    background-color: orange;
+    color: black;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 20px;
+}
+
+.para {
+    color: white;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.para a {
+    color: orange;
+}
+
+.form p img {
+    width: 30px;
+    height: 30px;
+    margin-right: 6px;
+    margin-top: 5px;
+}
+p{
+    color: white;
+}

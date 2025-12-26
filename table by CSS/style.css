@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: white;
+    background-color: #0f1828;
+}
+table{
+    margin: auto;
+    margin-top: 50px;
+    font-size: large;
+    border-collapse: collapse;
+    border: 6px groove black;
+}
+td,th{
+    width: 250px;
+    height: 50px;
+    border: 4px solid black;
+}
+p{
+    margin-top: 10px;
+}
+/* body {
+    background: #0f1828; /* dark background like image */
+    font-family: 'Segoe UI', sans-serif;
+} */
+
+.headings {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.heading {
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.blue {
+    color: #4db8ff; /* bright blue */
+}
+
+.yellow {
+    color: #f4ea3c; /* yellow */
+}
+.sub-text {
+    color: #d8d8d8;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bolder;
+}
+
+.author {
+    color: #ff6680; /* pinkish color */
+    font-weight: bolder;
+}
+td:hover{
+    background-color: rgb(22,202,157);
+    color: white;
+    transform: scale(1.1);
+    transition: 1s;
+    border-left: 20px groove rgb(138, 211, 240);
+    border-bottom: 10px groove rgb(138, 211, 240);
+
+}
+.google{
+    color: red;
+}
+.Twitter{
+    color: red;
+}
+.Amazon{
+    color: red;
+}
+.Linkdin{
+    color: red;
+}
+.Github{
+    color: red;
+}
